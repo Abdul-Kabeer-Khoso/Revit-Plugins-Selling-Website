@@ -95,7 +95,7 @@ const FreeRevitPurchase = ({ description, id }) => {
               <button
                 onClick={handleClose}
                 disabled={loading}
-                className="px-5 py-2 rounded-lg border border-gray-300 hover:bg-gray-100 disabled:opacity-50"
+                className="px-5 py-2 rounded-lg border border-gray-300 hover:bg-gray-100 disabled:opacity-50 hover:cursor-pointer"
               >
                 Cancel
               </button>
@@ -104,7 +104,7 @@ const FreeRevitPurchase = ({ description, id }) => {
                 <button
                   onClick={handleVerify}
                   disabled={loading}
-                  className="px-5 py-2 rounded-lg bg-black text-white hover:bg-gray-800 disabled:opacity-50 flex items-center gap-2"
+                  className="px-5 py-2 rounded-lg bg-black text-white hover:bg-gray-800 disabled:opacity-50 flex items-center gap-2 hover:cursor-pointer"
                 >
                   {loading ? (
                     <>
