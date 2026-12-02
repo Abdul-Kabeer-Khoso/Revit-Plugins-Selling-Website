@@ -163,3 +163,45 @@ Thank you for choosing our Revit Plugins!
 </html>
 `;
 };
+
+export const freePluginEmailTemplate = ({ customerEmail, pluginName }) => {
+  return `
+    <!DOCTYPE html>
+    <html>
+      <body style="margin:0; padding:30px; background:#f4f4f4; font-family:Arial,sans-serif;">
+        <div style="max-width:600px; margin:auto; background:#ffffff; padding:30px; border-radius:8px;">
+
+          <h2 style="color:#222222; text-align:center;">
+            Free Plugin Confirmation
+          </h2>
+
+          <p>Hello,</p>
+
+          <p>
+            Your request for the following free HamstrUK Revit plugin
+            has been successfully verified.
+          </p>
+
+          <div style="background:#f5f5f5; padding:15px; border-radius:6px;">
+            <strong>Plugin:</strong> ${pluginName}
+          </div>
+
+          <p style="margin-top:20px;">
+            Your previous purchase has been verified successfully.
+            Thank you for choosing HamstrUK!
+          </p>
+
+          <p>
+            If you have any questions, please contact us at
+            <a href="mailto:support@hamstruk.com">
+              support@hamstruk.com
+            </a>.
+          </p>
+
+          <p>Best regards,<br>HamstrUK Team</p>
+
+        </div>
+      </body>
+    </html>
+  `;
+};

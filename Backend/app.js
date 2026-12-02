@@ -15,6 +15,7 @@ import licenseRoutes from "./routes/licenseRoutes.js";
 import orderRoutes from "./routes/orderRoutes.js";
 import reviewRoutes from "./routes/reviewRoutes.js";
 import { stripeWebhook } from "./controllers/stripeController.js";
+import freePurchaseRoutes from "./routes/freePurchaseRoutes.js";
 import brevo from "./config/brevo.js";
 
 const app = express();
@@ -85,6 +86,7 @@ app.use("/api", stripeRoutes);
 app.use("/api", licenseRoutes);
 app.use("/api", orderRoutes);
 app.use("/api", reviewRoutes);
+app.use("/api/free-purchase", freePurchaseRoutes);
 
 app.listen(3000, () => {
   console.log("Server is running on port 3000");

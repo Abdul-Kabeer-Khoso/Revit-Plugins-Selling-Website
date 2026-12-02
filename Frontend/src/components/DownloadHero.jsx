@@ -46,6 +46,7 @@ const DownloadHero = () => {
             id={elem._id}
             description={elem.description}
             price={elem.price}
+            buttonName="Buy Now"
           />
         ))
       )}

@@ -40,18 +40,24 @@ const orderSchema = new mongoose.Schema(
 
     stripeSessionId: {
       type: String,
-      required: true,
       unique: true,
+      sparse: true,
     },
 
     paymentIntentId: {
       type: String,
-      required: true,
+      default: null,
     },
 
     paymentStatus: {
       type: String,
       default: "paid",
+    },
+
+    orderType: {
+      type: String,
+      enum: ["PAID", "FREE"],
+      default: "PAID",
     },
 
     licenseKey: {

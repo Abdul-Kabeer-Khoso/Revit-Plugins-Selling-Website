@@ -9,6 +9,7 @@ import AdminDashboard from "../pages/AdminDashboard";
 import ProtectedRoute from "../components/ProtectedRoute";
 import Testimonials from "../pages/Testimonials";
 import ReviewSubmission from "../pages/ReviewSubmission";
+import Download1 from "../pages/Download1";
 
 const router = createBrowserRouter([
   {
@@ -18,6 +19,10 @@ const router = createBrowserRouter([
   {
     path: "/downloads",
     element: <Downloads />,
+  },
+  {
+    path: "/download-1",
+    element: <Download1 />,
   },
   {
     path: "/families",
