@@ -43,7 +43,7 @@ const Download1Hero = () => {
           <FreeRevitPurchase
             key={idx}
             id={elem._id}
-            description={elem.description}
+            revitVersion={elem.revitVersion}
           />
         ))
       )}

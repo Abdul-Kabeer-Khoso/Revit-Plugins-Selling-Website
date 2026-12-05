@@ -1,7 +1,7 @@
 import { useState } from "react";
 import api from "../api/axios";
 
-const FreeRevitPurchase = ({ description, id }) => {
+const FreeRevitPurchase = ({ revitVersion, id }) => {
   const [showModal, setShowModal] = useState(false);
   const [licenseKey, setLicenseKey] = useState("");
   const [loading, setLoading] = useState(false);
@@ -49,7 +49,7 @@ const FreeRevitPurchase = ({ description, id }) => {
   return (
     <>
       <div className="bg-gray-300 text-sm md:text-lg rounded-lg mt-3 mx-5 py-3 px-5 flex justify-between items-center font-bold border-amber-950">
-        <p>FOR REVIT {description}</p>
+        <p>FOR REVIT {revitVersion}</p>
         <p>User/Year</p>
         <p>Free</p>
 
