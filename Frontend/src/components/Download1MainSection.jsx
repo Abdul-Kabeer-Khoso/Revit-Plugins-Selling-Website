@@ -24,7 +24,7 @@ const Download1MainSection = () => {
 
   useEffect(() => {
     api
-      .get(`${import.meta.env.VITE_API_URL}/api/download-1`)
+      .get(`${import.meta.env.VITE_API_URL}/api`)
       .then((res) => {
         // console.log(res.data.foundation);
         setData(res.data);

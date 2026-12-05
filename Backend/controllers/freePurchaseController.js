@@ -24,6 +24,7 @@ export const verifyFreePurchase = async (req, res) => {
     await sendFreePluginEmail({
       customerEmail: license.customerEmail,
       pluginName: freePlugin.description,
+      downloadLink: freePlugin.fileUrl,
     });
 
     return res.status(200).json({

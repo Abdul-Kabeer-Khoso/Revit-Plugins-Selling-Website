@@ -10,7 +10,7 @@ const Download1Hero = () => {
 
   useEffect(() => {
     api
-      .get(`${import.meta.env.VITE_API_URL}/api/download`)
+      .get(`${import.meta.env.VITE_API_URL}/api/download1`)
       .then((res) => {
         setRevit(res.data);
       })
