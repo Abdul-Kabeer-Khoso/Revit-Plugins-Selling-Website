@@ -14,6 +14,7 @@ import stripeRoutes from "./routes/stripeRoutes.js";
 import licenseRoutes from "./routes/licenseRoutes.js";
 import orderRoutes from "./routes/orderRoutes.js";
 import reviewRoutes from "./routes/reviewRoutes.js";
+import freeDownloadRoutes from "./routes/freeDownloadRoutes.js";
 import { stripeWebhook } from "./controllers/stripeController.js";
 import freePurchaseRoutes from "./routes/freePurchaseRoutes.js";
 import brevo from "./config/brevo.js";
@@ -86,6 +87,7 @@ app.use("/api", stripeRoutes);
 app.use("/api", licenseRoutes);
 app.use("/api", orderRoutes);
 app.use("/api", reviewRoutes);
+app.use("/api/download1", freeDownloadRoutes);
 app.use("/api/free-purchase", freePurchaseRoutes);
 
 app.listen(3000, () => {

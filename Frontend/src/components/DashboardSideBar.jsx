@@ -37,6 +37,15 @@ const DashboardSideBar = ({ setActiveDashboard, activeDashboard }) => {
         </div>
 
         <div
+          onClick={() => setActiveDashboard("Download-1")}
+          className={`w-full h-auto p-2 font-bold rounded-lg mb-4 flex justify-center items-center hover:cursor-pointer
+                    ${activeDashboard == "Download-1" ? "bg-teal-600 text-white" : "bg-gray-200 text-black "}
+                `}
+        >
+          Download-1
+        </div>
+
+        <div
           onClick={() => setActiveDashboard("Families")}
           className={`w-full h-auto p-2  font-bold rounded-lg mb-4 flex justify-center items-center hover:cursor-pointer
                  ${activeDashboard == "Families" ? "bg-teal-600 text-white" : "bg-gray-200 text-black"}
